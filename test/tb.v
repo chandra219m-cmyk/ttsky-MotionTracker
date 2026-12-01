@@ -11,7 +11,7 @@ module tb;
 `endif
     tt_um_motion_tracker user_project(
 `ifdef GL_TEST
-        .VPWR(1'b1), .VGND(1'b0),
+         .VPWR(VPWR),.VGND(VGND),
 `endif
         .clk(clk),.rst_n(rst_n),.ena(ena),.ui_in(ui_in),.uio_in(uio_in),
         .uo_out(uo_out),.uio_out(uio_out),.uio_oe(uio_oe));
