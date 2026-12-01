@@ -1,6 +1,6 @@
 project:
-  title: "Configurable Rotary Motion and Position Tracker"
-  author: "REPLACE WITH YOUR NAME"
+  title: "Motion Tracker"
+  author: "Chandrashekharachar M R"
   discord: ""
   description: "Quadrature position and direction tracking with programmable decoding, filtering, speed windows and error detection."
   language: "Verilog"
