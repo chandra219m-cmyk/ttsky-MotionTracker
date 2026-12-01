@@ -5,6 +5,10 @@ module tb;
     reg [7:0] ui_in, uio_in;
     wire [7:0] uo_out, uio_out, uio_oe;
     initial begin $dumpfile("tb.fst"); $dumpvars(0,tb); end
+    `ifdef GL_TEST
+    supply1 VPWR;
+    supply0 VGND;
+`endif
     tt_um_motion_tracker user_project(
 `ifdef GL_TEST
         .VPWR(1'b1), .VGND(1'b0),
