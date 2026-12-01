@@ -79,4 +79,4 @@ async def test_motion_tracker(dut):
     await ab(3,8); await FallingEdge(dut.clk); dut.ena.value=1
     await wr(0,0); await wr(4,3); await wr(0,5); await ticks(20); await pos(0)
     await FallingEdge(dut.clk); dut.rst_n.value=0; await ticks(3); assert int(dut.uo_out.value)==0
-    dut._log.info("ALL CRMPT PIN-LEVEL CHECKS PASSED")
+    dut._log.info("ALL MOTION TRACKER PIN-LEVEL CHECKS PASSED")
